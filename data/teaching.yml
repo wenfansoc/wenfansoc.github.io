@@ -111,3 +111,18 @@ quotes:
     who: "Regression Models for Categorical Data"
   - text: "My understanding of statistics has grown a lot and I have already seen the effects of this in my work and research."
     who: "Regression Models for Categorical Data"
+
+# Collage of cards and notes students left (photographed 2026-10-19). Pieces are cut so that
+# no names, dates, or personal details show. x/y/w are % of the collage box; r is tilt in degrees.
+cards:
+  - {img: c_leaves, x: 0,  y: 3,  w: 29, r: -4,   alt: "Front of a card with painted leaves"}
+  - {img: c_yuhwa,  x: 26, y: 0,  w: 30, r: 2.5,  alt: "Handwritten note on a red holiday card: I really enjoyed your class and learned a lot"}
+  - {img: c_ellie,  x: 50, y: 18, w: 28, r: -2,   alt: "Handwritten card: It was my first time ever learning about sociology, and I really enjoyed it"}
+  - {img: c_snoopy, x: 81, y: 0,  w: 18, r: 5,    alt: "Front of a Snoopy card that says Thanks"}
+  - {img: c_bryant, x: 1,  y: 38, w: 40, r: 1.5,  alt: "Handwritten card: Thank you for a great semester, I learned plenty in your class"}
+  - {img: c_crane,  x: 40, y: 40, w: 34, r: -1.5, alt: "A small paper crane and a torn-off note slipped under the office door with a paper"}
+  - {img: c_greet,  x: 78, y: 45, w: 21, r: -5,   alt: "Front of a red Season's Greetings card"}
+  - {img: c_bongki, x: 0,  y: 59, w: 37, r: -2,   alt: "Handwritten card from a graduate student thanking her for serving on a dissertation committee"}
+  - {img: c_thanks, x: 37, y: 73, w: 21, r: 4,    alt: "Front of a floral thank-you card"}
+  - {img: c_stata,  x: 61, y: 80, w: 33, r: -2.5, alt: "Handwritten card: conversations on sociological studies and how to gather data and sort it using Stata"}
+  - {img: c_sarah,  x: 4,  y: 84, w: 30, r: 2,    alt: "Handwritten card in pencil: Dear Professor Wen, I just wanted to thank you"}

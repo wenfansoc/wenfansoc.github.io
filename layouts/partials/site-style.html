@@ -279,6 +279,18 @@
   .t-glyph .g-qm{font-family:var(--serif); font-size:15px; font-style:italic; fill:var(--accent)}
   .t-glyph .g-s1{fill:var(--accent)} .t-glyph .g-s2{fill:var(--gold)} .t-glyph .g-s3{fill:var(--muted); opacity:.5}
   @media (max-width:640px){.t-glyph{display:none}}
+  /* Collage of student cards: pieces scattered on the page like cards left on a desk. */
+  .t-collage{position:relative; aspect-ratio:100/66; margin:10px 0 34px}
+  .t-collage img{position:absolute; left:var(--x); top:var(--y); width:var(--w); height:auto; border-radius:2px;
+    box-shadow:0 1px 2px rgba(0,0,0,.10), 0 12px 24px -14px rgba(0,0,0,.45); transform:rotate(var(--r));
+    transition:transform .25s ease, box-shadow .25s ease}
+  .t-collage img:hover{transform:rotate(0) scale(1.08); z-index:50 !important; box-shadow:0 2px 4px rgba(0,0,0,.12), 0 18px 34px -14px rgba(0,0,0,.5)}
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .t-collage img{filter:brightness(.88)} }
+  :root[data-theme="dark"] .t-collage img{filter:brightness(.88)}
+  @media (max-width:620px){
+    .t-collage{aspect-ratio:auto; display:grid; grid-template-columns:1fr 1fr; gap:14px 12px; align-items:center}
+    .t-collage img{position:static; width:100%}
+  }
   .t-quotes{display:grid; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); gap:18px 28px; margin-top:6px}
   .t-quote{margin:0; padding:2px 0 2px 16px; border-left:2px solid var(--accent)}
   .page .t-quote blockquote{margin:0; padding:0; border:none; font-family:var(--serif); font-size:1.02rem; line-height:1.5; color:var(--ink)}

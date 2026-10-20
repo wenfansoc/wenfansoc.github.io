@@ -69,6 +69,14 @@
     {{- with $data.quotes }}
     <section class="t-group">
       <p class="eyebrow">In students’ words</p>
+      {{- with $data.cards }}
+      <div class="t-collage" aria-label="Cards and notes students have left for me">
+        {{- range $i, $c := . }}
+        <img src="{{ printf "img/cards/%s.jpg" $c.img | relURL }}" alt="{{ $c.alt }}" loading="lazy"
+             style="--x:{{ $c.x }}%; --y:{{ $c.y }}%; --w:{{ $c.w }}%; --r:{{ $c.r }}deg; z-index:{{ add $i 1 }}">
+        {{- end }}
+      </div>
+      {{- end }}
       <div class="t-quotes">
         {{- range . }}
         <figure class="t-quote">
