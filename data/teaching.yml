@@ -112,17 +112,19 @@ quotes:
   - text: "My understanding of statistics has grown a lot and I have already seen the effects of this in my work and research."
     who: "Regression Models for Categorical Data"
 
-# Collage of cards and notes students left (photographed 2026-10-19). Pieces are cut so that
-# no names, dates, or personal details show. x/y/w are % of the collage box; r is tilt in degrees.
+# Collage of cards and notes students left (photographed 2026-10-19). Each handwritten piece is cut
+# down to its most moving line(s), with no names, dates, or personal details. Card fronts sit
+# underneath; handwritten strips are layered on top. x/w are % of box width, y % of box height; r is tilt in degrees.
 cards:
-  - {img: c_leaves, x: 0,  y: 3,  w: 29, r: -4,   alt: "Front of a card with painted leaves"}
-  - {img: c_yuhwa,  x: 26, y: 0,  w: 30, r: 2.5,  alt: "Handwritten note on a red holiday card: I really enjoyed your class and learned a lot"}
-  - {img: c_ellie,  x: 50, y: 18, w: 28, r: -2,   alt: "Handwritten card: It was my first time ever learning about sociology, and I really enjoyed it"}
-  - {img: c_snoopy, x: 81, y: 0,  w: 18, r: 5,    alt: "Front of a Snoopy card that says Thanks"}
-  - {img: c_bryant, x: 1,  y: 38, w: 40, r: 1.5,  alt: "Handwritten card: Thank you for a great semester, I learned plenty in your class"}
-  - {img: c_crane,  x: 40, y: 40, w: 34, r: -1.5, alt: "A small paper crane and a torn-off note slipped under the office door with a paper"}
-  - {img: c_greet,  x: 78, y: 45, w: 21, r: -5,   alt: "Front of a red Season's Greetings card"}
-  - {img: c_bongki, x: 0,  y: 59, w: 37, r: -2,   alt: "Handwritten card from a graduate student thanking her for serving on a dissertation committee"}
-  - {img: c_thanks, x: 37, y: 73, w: 21, r: 4,    alt: "Front of a floral thank-you card"}
-  - {img: c_stata,  x: 61, y: 80, w: 33, r: -2.5, alt: "Handwritten card: conversations on sociological studies and how to gather data and sort it using Stata"}
-  - {img: c_sarah,  x: 4,  y: 84, w: 30, r: 2,    alt: "Handwritten card in pencil: Dear Professor Wen, I just wanted to thank you"}
+  - {img: l_leaves, x: 0, y: 8.8, w: 23, r: -3,   alt: "Front of a card with painted leaves"}
+  - {img: l_snoopy, x: 82, y: 2.9, w: 17, r: 4,    alt: "Front of a Snoopy card that says Thanks"}
+  - {img: l_crane, x: 33, y: 8.8, w: 30, r: 1.5,  alt: "A small paper crane and a torn-off note slipped under the office door with a paper"}
+  - {img: l_greet, x: 17, y: 50.0, w: 18, r: 3,    alt: "Front of a red Season's Greetings card"}
+  - {img: l_thanks, x: 61, y: 47.1, w: 20, r: -4,   alt: "Front of a floral thank-you card"}
+  - {img: l_yuhwa, x: 14, y: 1.5, w: 30, r: -1.5,   alt: "Handwritten note on a red card: you did a really really good job for your first teaching. I'm happy to be in your class"}
+  - {img: l_ellie, x: 55, y: 0.0, w: 29, r: 1.5,    alt: "Handwritten card: It was my first time ever learning about sociology, and I really enjoyed it"}
+  - {img: l_stata, x: 1, y: 58.8, w: 21, r: 2,  alt: "Handwritten card: love to have more conversations with you on sociological studies and the means to gather data and sort using Stata"}
+  - {img: l_owen, x: 0, y: 77.9, w: 24, r: -2.5,   alt: "Handwritten card: Your class has helped me more than you know"}
+  - {img: l_bryant, x: 29, y: 66.2, w: 38, r: -1, alt: "Handwritten card: Your desire to constantly improve as a teacher is what sets you apart"}
+  - {img: l_bongki, x: 37, y: 88.2, w: 40, r: 0.8,   alt: "Handwritten card from a graduate student: I have been very lucky to have you on my thesis committee"}
+  - {img: l_sarah, x: 76, y: 73.5, w: 24, r: 2.5,    alt: "Handwritten card in pencil: encouraging us to participate, it made me excited to learn"}
