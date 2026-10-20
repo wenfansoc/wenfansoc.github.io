@@ -44,6 +44,7 @@
 
   .page blockquote.rd-quote{margin:0; padding:0; border:none; background:none; font-style:normal}
   .rd-back .bt{font-size:12.5px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); margin:0 0 10px}
+  .rd-back .bt2{margin-top:22px}
   .rd-back .bt i{text-transform:none; letter-spacing:0; font-family:var(--serif); font-size:14px}
   .rd-quote p{margin:0 0 8px; font-style:normal}
   .rd-quote .q{font-family:var(--serif); font-size:1.05rem; line-height:1.75}
@@ -109,6 +110,14 @@
                 {{- with $it.ex_en }}<p class="en-q">{{ . }}</p>{{ end }}
                 {{- with $it.ex_src }}<p class="src">{{ . }}</p>{{ end }}
               </blockquote>
+              {{- with $it.ex2 }}
+              <p class="bt bt2">From {{ $it.ex2_from | markdownify }}</p>
+              <blockquote class="rd-quote">
+                <p class="q"{{ with $it.ex2_lang }} lang="{{ . }}"{{ end }}><span class="hl">{{ . }}</span></p>
+                {{- with $it.ex2_en }}<p class="en-q">{{ . }}</p>{{ end }}
+                {{- with $it.ex2_src }}<p class="src">{{ . }}</p>{{ end }}
+              </blockquote>
+              {{- end }}
               <button class="rd-flip" type="button">Turn back <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg></button>
             </div>
             {{- end }}
