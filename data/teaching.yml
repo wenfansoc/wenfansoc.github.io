@@ -115,7 +115,8 @@ quotes:
 # Collage of cards and notes students left (photographed 2026-10-19). Card fronts and the paper crane sit
 # underneath as background; on top, one paper slip per student holds lines lifted from their card and
 # set on an even paper tone (no names, dates, or personal details; Tiffany's signature erased from the note).
-# Built by a script kept outside the repo. x/w are % of box width, y % of box height; r is tilt in degrees.
+# The page shows one flattened image, static/img/student_cards_collage.jpg, rendered from this list
+# (scripts in _prep/: compose_cards.py, render_collage.sh). x/w are % of box width, y % of box height; r is tilt in degrees.
 cards:
   - {img: b_leaves, x: 0, y: 0.0, w: 27, r: -2, alt: "Front of a card with painted leaves"}
   - {img: b_greet, x: 1, y: 47.2, w: 22, r: 2.5, alt: "Front of a red Season's Greetings card"}
